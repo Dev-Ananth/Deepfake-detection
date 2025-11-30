@@ -1,0 +1,9 @@
+opencv-python
+tensorflow>=2.11
+keras
+mtcnn
+numpy
+pillow
+tqdm
+scikit-learn
+ffmpeg-python

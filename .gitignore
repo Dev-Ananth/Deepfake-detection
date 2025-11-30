@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.h5
+*.mp4
+*.avi
+*.jpg
+*.png
+data/
+models/
+*.log
+*.tmp
+*.ckpt
